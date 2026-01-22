@@ -1,0 +1,26 @@
+# Logs
+logs/*.log
+logs/*.json
+!logs/.gitkeep
+
+# Composer
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if using)
+node_modules/
+package-lock.json
