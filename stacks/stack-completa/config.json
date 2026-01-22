@@ -1,0 +1,35 @@
+{
+    "name": "Stack Completa",
+    "version": "3.0",
+    "description": "Portainer + Traefik + n8n + Evolution API + PostgreSQL. Stack completa para automação e WhatsApp.",
+    "icon": "fas fa-layer-group text-purple-600",
+    "color": "bg-purple-100",
+    "services": ["Traefik", "Portainer", "n8n", "Evolution API", "PostgreSQL"],
+    "domains": [
+        {
+            "key": "PORTAINER_DOMAIN",
+            "label": "Domínio do Portainer",
+            "placeholder": "portainer.meusite.com"
+        },
+        {
+            "key": "TRAEFIK_DOMAIN",
+            "label": "Domínio do Traefik",
+            "placeholder": "traefik.meusite.com"
+        },
+        {
+            "key": "N8N_DOMAIN",
+            "label": "Domínio do n8n",
+            "placeholder": "n8n.meusite.com"
+        },
+        {
+            "key": "EVOLUTION_DOMAIN",
+            "label": "Domínio da Evolution API",
+            "placeholder": "api.meusite.com"
+        }
+    ],
+    "requirements": {
+        "ram": "2GB",
+        "disk": "20GB",
+        "os": "Ubuntu 20.04+"
+    }
+}

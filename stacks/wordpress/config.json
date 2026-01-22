@@ -1,0 +1,30 @@
+{
+    "name": "WordPress + MySQL",
+    "version": "6.4",
+    "description": "WordPress com MySQL e Traefik para SSL automático. Ideal para blogs e sites.",
+    "icon": "fab fa-wordpress text-blue-600",
+    "color": "bg-blue-100",
+    "services": ["Traefik", "WordPress", "MySQL", "phpMyAdmin"],
+    "domains": [
+        {
+            "key": "TRAEFIK_DOMAIN",
+            "label": "Domínio do Traefik",
+            "placeholder": "traefik.meusite.com"
+        },
+        {
+            "key": "WORDPRESS_DOMAIN",
+            "label": "Domínio do WordPress",
+            "placeholder": "www.meusite.com"
+        },
+        {
+            "key": "PHPMYADMIN_DOMAIN",
+            "label": "Domínio do phpMyAdmin",
+            "placeholder": "phpmyadmin.meusite.com"
+        }
+    ],
+    "requirements": {
+        "ram": "1GB",
+        "disk": "10GB",
+        "os": "Ubuntu 20.04+"
+    }
+}
