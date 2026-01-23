@@ -1356,22 +1356,19 @@ foreach ($allStacks as &$stack) {
                     // Show credentials
                     const credentialsList = document.getElementById('credentials-list');
                     credentialsList.innerHTML = '';
-                    
-                    const importantKeys = ['EVOLUTION_API_KEY', 'POSTGRES_PASSWORD', 'N8N_ENCRYPTION_KEY', 'MINIO_ROOT_PASSWORD'];
-                    
-                    for (const [key, value] of Object.entries(data.passwords)) {
-                        if (importantKeys.includes(key)) {
+
+                    if (data.credentials && Object.keys(data.credentials).length > 0) {
+                        for (const [key, value] of Object.entries(data.credentials)) {
                             const div = document.createElement('div');
                             div.className = 'flex justify-between items-center py-2 border-b border-slate-700';
                             div.innerHTML = `
                                 <span class="text-slate-400">${key}:</span>
-                                <code class="text-green-400 bg-slate-900 px-2 py-1 rounded">${value}</code>
+                                <code class="text-green-400 bg-slate-900 px-2 py-1 rounded text-xs">${value}</code>
                             `;
                             credentialsList.appendChild(div);
                         }
+                        document.getElementById('credentials-output').classList.remove('hidden');
                     }
-                    
-                    document.getElementById('credentials-output').classList.remove('hidden');
                     
                     // Scroll to output
                     document.getElementById('script-output').scrollIntoView({ behavior: 'smooth', block: 'start' });
